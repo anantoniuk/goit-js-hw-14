@@ -42,7 +42,9 @@ const people = [
   { name: "Emily", age: 17, occupation: "designer" },
 ];
 const getAdults = (users) => {
-  return users.filter((user) => user.age > 18);
+  const filteredUsers = users.filter((user) => user.age > 18);
+  const names = filteredUsers.map((user) => user.name);
+  return names;
 };
 console.log(getAdults(people));
 // 3. Напишіть функцію filterRange(arr, a, b), яка приймає масив arr, шукає в ньому елементи більші-рівні a та менші-рівні b і віддає масив цих елементів.
